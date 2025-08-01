@@ -1,0 +1,114 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    text-transform: capitalize;
+    font-family: sans-serif;
+}
+
+.menu-links {
+    margin-left: 60%;
+}
+
+td label {
+    font-weight: bold;
+    color: gray;
+}
+
+.photo-label::after {
+    content: none;
+}
+
+.form-registration {
+    padding: 30px 35px;
+    box-shadow: 0px 0px 12px gray;
+    width: fit-content;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+#photo-upload {
+    padding: 17px 285px 17px 18px;
+    border: 1px solid darkgreen;
+    width: fit-content;
+}
+
+.form-control {
+    border-color: darkgreen;
+    border-width: 0px 0px 2px;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+    resize: none;
+}
+
+table .form-footer-row {
+    text-align: center;
+}
+
+.brand-section {
+    width: 275px;
+}
+
+.form-registration table {
+    width: 900px;
+}
+
+.form-heading {
+    text-align: center;
+    color: darkgreen;
+    font-weight: 400;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.head {
+    margin-bottom: 20px;
+    overflow-x: auto;
+    padding: 10px 32px;
+    box-shadow: 0px 2px 8px gray;
+}
+
+.menu-link {
+    text-decoration: none;
+    margin: 17px;
+    color: gray;
+}
+
+.btn-submit {
+    padding: 8px 70px;
+    background-color: darkgreen;
+    border-radius: 8px;
+    border: none;
+    font-size: 20px;
+    color: white;
+}
+
+.form-wrapper {
+    overflow-x: auto;
+    padding: 24px 0px;
+    width: 100%;
+}
+
+.brand-section img {
+    width: 100%;
+}
+
+.menu-link:hover {
+    color: black;
+}
+
+.head div {
+    display: inline-block;
+}
+
+.address-cell textarea {
+    margin-top: 6px;
+}
+
+.form-registration td {
+    padding: 20px 48px;
+}

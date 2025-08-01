@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Source+Sans+3:wght@300;500;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  
+  <div class="head">
+    <div class="brand-section">
+      <img src="https://jawan-tech.web.app/landscape_logo.png" alt="Site Logo" />
+    </div>
+    <div class="menu-links">
+      <a href="#" class="menu-link">Download PDF</a>
+      <a href="#" class="menu-link">Registration</a>
+    </div>
+  </div>
+
+  <div class="form-wrapper">
+    <form class="form-registration">
+      <table>
+        <tr>
+          <td colspan="3">
+            <h1 class="form-heading">Registration Form</h1>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="institute-select">Institute</label><br />
+            <select name="institute" id="institute-select" class="form-control input-field">
+              <option selected disabled>Select option</option>
+              <option>Hussainabad Campus (adamjee)</option>
+            </select>
+          </td>
+          <td>
+            <label for="course-select-new">Course</label><br />
+            <select name="course" id="course-select-new" class="form-control input-field">
+              <option selected disabled>Select option</option>
+              <option>Web & mobile App dev course</option>
+            </select>
+          </td>
+          <td>
+            <label for="preferred-time">Preferred Time</label><br />
+            <select name="preferred_time" id="preferred-time" class="form-control input-field">
+              <option selected disabled>Select timing</option>
+              <option>Module A: Saturday 10am to 2pm</option>
+              <option>Module B: Saturday 2pm to 6pm</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="fullname-input">Full Name</label><br />
+            <input type="text" id="fullname-input" class="form-control input-field" required />
+          </td>
+          <td>
+            <label for="guardian-name">Parent/Guardian Name</label><br />
+            <input type="text" id="guardian-name" class="form-control input-field" required />
+          </td>
+          <td>
+            <label for="email-input">Email Address</label><br />
+            <input type="email" id="email-input" class="form-control input-field" placeholder="abc123@gmail.com" required />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="phone-input">Contact Number</label><br />
+            <input type="number" id="phone-input" class="form-control input-field" placeholder="03XXXXXXXXX" required />
+          </td>
+          <td>
+            <label for="city-input">City</label><br />
+            <input type="text" id="city-input" class="form-control input-field" placeholder="Enter your city name" required />
+          </td>
+          <td>
+            <label for="cnic-input">CNIC / BForm</label><br />
+            <input type="number" id="cnic-input" class="form-control input-field" placeholder="4XXXXXXXXXX" required />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="gender-select">Gender</label><br />
+            <select name="gender" id="gender-select" class="form-control input-field">
+              <option selected disabled>Select gender</option>
+              <option>Male</option>
+              <option>Female</option>
+            </select>
+          </td>
+          <td>
+            <label for="dob-input">Date of Birth</label><br />
+            <input type="date" id="dob-input" class="form-control input-field" required />
+          </td>
+          <td>
+            <label for="qualification-select">Last Qualification</label><br />
+            <select name="qualification" id="qualification-select" class="form-control input-field">
+              <option selected disabled>Select option</option>
+              <option>Under Matric</option>
+              <option>Matric / O-Level</option>
+              <option>Intermediate / A-Level</option>
+              <option>Graduate</option>
+              <option>Masters</option>
+              <option>PhD</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" class="address-cell">
+            <label for="address-area">Permanent Address</label><br />
+            <textarea name="address" id="address-area" class="form-control input-field"></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3">
+            <label for="photo-upload" class="photo-label">
+              Passport Size Profile Image (Face Front and Decent Picture)
+            </label><br />
+            <input type="file" id="photo-upload" class="form-control input-field" required />
+          </td>
+        </tr>
+        <tr class="form-footer-row">
+          <td colspan="3">
+            <button type="submit" class="btn-submit">Submit Form</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+</body>
+</html>
